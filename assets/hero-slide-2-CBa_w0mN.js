@@ -1,0 +1,1 @@
+var e=`/kuwait-mohe-preview/assets/hero-slide-2-ClfaK1iL.jpg`;export{e as t};

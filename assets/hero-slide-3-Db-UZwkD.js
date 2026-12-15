@@ -1,0 +1,1 @@
+var e=`/kuwait-mohe-preview/assets/hero-slide-1-DOi2RfMB.jpg`,t=`/kuwait-mohe-preview/assets/hero-slide-3-8js2I5oD.jpg`;export{e as n,t};

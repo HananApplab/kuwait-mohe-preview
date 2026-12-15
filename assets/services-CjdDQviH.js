@@ -1,0 +1,1 @@
+import{c as e,i as t,o as n,r}from"./Icon-BSTKA41T.js";import{n as i}from"./smoothScroll-DF0xfuT1.js";import{t as a}from"./MotionConfig-CgVPdrJZ.js";import{t as o}from"./ServicesPage-qkHPw_Iv.js";var s=e(n(),1),c=t(),l=r();i(),(0,c.createRoot)(document.getElementById(`root`)).render((0,l.jsx)(s.StrictMode,{children:(0,l.jsx)(a,{reducedMotion:`user`,children:(0,l.jsx)(o,{})})}));

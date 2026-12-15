@@ -1,0 +1,1 @@
+var e=`/kuwait-mohe-preview/assets/service-stage-stars-f5AP79Dh.jpg`;export{e as t};
